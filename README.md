@@ -41,7 +41,7 @@ El entrenamiento se realizó en Google Colab mediante limpieza de datos, clasifi
 
 La aplicación permite ingresar reseñas y obtener una clasificación del sentimiento junto con el porcentaje de confianza estimado.
 
-**Enlace de Streamlit:** [Agregar enlace de la aplicación]
+**Enlace de Streamlit:** https://github.com/andreadl06/analizador-sentimientos.git
 
 ## Evidencias
 
