@@ -31,7 +31,7 @@ El modelo fue entrenado utilizando Scikit-Learn, TF-IDF y Logistic Regression.
 
 Amazon Fine Food Reviews.
 
-**Enlace:** https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
+**Enlace:** https://bjykxxnzngfutex3wi2gtd.streamlit.app/
 
 ## Entrenamiento del modelo
 
@@ -47,11 +47,11 @@ La aplicación permite ingresar reseñas y obtener una clasificación del sentim
 
 ### Evaluación del modelo en Google Colab
 
-![Métricas y matriz de confusión](evidencias/metricas-colab.png)
+![Métricas y matriz de confusión](metricas-colab.png)
 
 ### Aplicación funcionando en Streamlit
 
-![Clasificador de sentimientos](evidencias/streamlit.png)
+![Clasificador de sentimientos](streamlit.png)
 
 ## Archivos del proyecto
 
