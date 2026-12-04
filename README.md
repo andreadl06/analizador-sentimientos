@@ -43,15 +43,6 @@ La aplicación permite ingresar reseñas y obtener una clasificación del sentim
 
 **Enlace de Streamlit:** https://github.com/andreadl06/analizador-sentimientos.git
 
-## Evidencias
-
-### Evaluación del modelo en Google Colab
-
-![Métricas y matriz de confusión](metricas-colab.png)
-
-### Aplicación funcionando en Streamlit
-
-![Clasificador de sentimientos](streamlit.png)
 
 ## Archivos del proyecto
 
